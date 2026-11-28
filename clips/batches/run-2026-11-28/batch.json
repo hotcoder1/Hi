@@ -1,0 +1,35 @@
+{
+ "date": "2026-11-28",
+ "clips": [
+  {
+   "id": "kaicenat-6",
+   "streamer": "kaicenat",
+   "keep": [
+    "0-29"
+   ],
+   "title": "Kai's GTA 6 flying kick",
+   "post_caption": "\"why are you touching me?\" … FLYING KICK 😭\n🎥 @kaicenat on Twitch\n#gta6 #gtavi #gta6clips #kaicenat #vicecity",
+   "url": "https://www.twitch.tv/kaicenat/clip/ResourcefulPleasantCasetteBIRB-o4dpCMlGWX1vzPry",
+   "punch": 26.3
+  },
+  {
+   "id": "ishowspeed-6",
+   "streamer": "ishowspeed",
+   "keep": [
+    "5-14",
+    "21-25",
+    "26.8-35",
+    "52-60"
+   ],
+   "title": "Speed got chased by a shark",
+   "post_caption": "Speed went scuba diving in Vice City… the shark had other plans 🦈\n🎥 @ishowspeed on Twitch\n#gta6 #gtavi #gta6clips #ishowspeed #vicecity",
+   "url": "https://www.twitch.tv/ishowspeed/clip/CrypticStrongRatBloodTrail-qU-oZxcrr0gVwjd-",
+   "punch": 8.3
+  }
+ ],
+ "skipped": {
+  "lacy": "IRL Thanksgiving streams, no GTA",
+  "jasontheween": "IRL streams; the few GTA clips were strip club / unclear",
+  "stableronaldo": "IRL streams, no GTA"
+ }
+}

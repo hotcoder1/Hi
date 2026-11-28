@@ -1,0 +1,247 @@
+{
+ "language": "en",
+ "segments": [
+  {
+   "start": 0.37,
+   "end": 1.41,
+   "text": "Let's fucking go!"
+  },
+  {
+   "start": 1.61,
+   "end": 3.17,
+   "text": "Yo bro, why are you touch-"
+  },
+  {
+   "start": 3.17,
+   "end": 3.67,
+   "text": "It's time, Jason!"
+  },
+  {
+   "start": 3.67,
+   "end": 5.21,
+   "text": "Why are you touching me?"
+  },
+  {
+   "start": 7.15,
+   "end": 7.59,
+   "text": "Whoa!"
+  },
+  {
+   "start": 8.69,
+   "end": 9.95,
+   "text": "I'm leaving, okay?"
+  },
+  {
+   "start": 10.63,
+   "end": 11.41,
+   "text": "Just-"
+  },
+  {
+   "start": 11.41,
+   "end": 11.99,
+   "text": "Let me go!"
+  },
+  {
+   "start": 23.89,
+   "end": 25.39,
+   "text": "Yes, we've sent an officer, we have-"
+  },
+  {
+   "start": 25.39,
+   "end": 26.19,
+   "text": "Oh my-"
+  }
+ ],
+ "words": [
+  {
+   "start": 0.37,
+   "end": 1.07,
+   "word": "Let's"
+  },
+  {
+   "start": 1.07,
+   "end": 1.07,
+   "word": "fucking"
+  },
+  {
+   "start": 1.07,
+   "end": 1.41,
+   "word": "go!"
+  },
+  {
+   "start": 1.61,
+   "end": 1.73,
+   "word": "Yo"
+  },
+  {
+   "start": 1.73,
+   "end": 1.95,
+   "word": "bro,"
+  },
+  {
+   "start": 2.07,
+   "end": 2.29,
+   "word": "why"
+  },
+  {
+   "start": 2.29,
+   "end": 2.61,
+   "word": "are"
+  },
+  {
+   "start": 2.61,
+   "end": 2.79,
+   "word": "you"
+  },
+  {
+   "start": 2.79,
+   "end": 3.01,
+   "word": "touch"
+  },
+  {
+   "start": 3.01,
+   "end": 3.17,
+   "word": "-"
+  },
+  {
+   "start": 3.17,
+   "end": 3.57,
+   "word": "It's"
+  },
+  {
+   "start": 3.57,
+   "end": 3.67,
+   "word": "time,"
+  },
+  {
+   "start": 3.67,
+   "end": 3.67,
+   "word": "Jason!"
+  },
+  {
+   "start": 3.67,
+   "end": 3.75,
+   "word": "Why"
+  },
+  {
+   "start": 3.75,
+   "end": 4.21,
+   "word": "are"
+  },
+  {
+   "start": 4.21,
+   "end": 4.39,
+   "word": "you"
+  },
+  {
+   "start": 4.39,
+   "end": 4.83,
+   "word": "touching"
+  },
+  {
+   "start": 4.83,
+   "end": 5.21,
+   "word": "me?"
+  },
+  {
+   "start": 7.15,
+   "end": 7.59,
+   "word": "Whoa!"
+  },
+  {
+   "start": 8.69,
+   "end": 9.13,
+   "word": "I'm"
+  },
+  {
+   "start": 9.13,
+   "end": 9.43,
+   "word": "leaving,"
+  },
+  {
+   "start": 9.73,
+   "end": 9.95,
+   "word": "okay?"
+  },
+  {
+   "start": 10.63,
+   "end": 10.79,
+   "word": "Just"
+  },
+  {
+   "start": 10.79,
+   "end": 11.41,
+   "word": "-"
+  },
+  {
+   "start": 11.41,
+   "end": 11.57,
+   "word": "Let"
+  },
+  {
+   "start": 11.57,
+   "end": 11.71,
+   "word": "me"
+  },
+  {
+   "start": 11.71,
+   "end": 11.99,
+   "word": "go!"
+  },
+  {
+   "start": 23.89,
+   "end": 24.15,
+   "word": "Yes,"
+  },
+  {
+   "start": 24.27,
+   "end": 24.47,
+   "word": "we've"
+  },
+  {
+   "start": 24.47,
+   "end": 24.59,
+   "word": "sent"
+  },
+  {
+   "start": 24.59,
+   "end": 24.75,
+   "word": "an"
+  },
+  {
+   "start": 24.75,
+   "end": 25.05,
+   "word": "officer,"
+  },
+  {
+   "start": 25.25,
+   "end": 25.37,
+   "word": "we"
+  },
+  {
+   "start": 25.37,
+   "end": 25.39,
+   "word": "have"
+  },
+  {
+   "start": 25.39,
+   "end": 25.39,
+   "word": "-"
+  },
+  {
+   "start": 25.39,
+   "end": 25.91,
+   "word": "Oh"
+  },
+  {
+   "start": 25.91,
+   "end": 26.15,
+   "word": "my"
+  },
+  {
+   "start": 26.15,
+   "end": 26.19,
+   "word": "-"
+  }
+ ]
+}
