@@ -1,5 +1,5 @@
 {
- "last_run": "2026-11-28T13:00Z",
+ "last_run": "2026-11-30T13:00Z",
  "used_urls": [
   "https://www.twitch.tv/xqc/clip/WealthyNimbleHamsterDansGame-yrU7UShZomelh1Ke",
   "https://www.twitch.tv/xqc/clip/TrustworthyCarefulJalapenoKAPOW--CPhZdDJiBW-X0-C",
@@ -38,7 +38,11 @@
   "https://www.twitch.tv/ishowspeed/clip/AbstemiousBrainyLouseEleGiggle-W6F4fYlUCtyHh9b3",
   "https://www.twitch.tv/kaicenat/clip/MistyFastChickpeaBatChest-1l50Cnz_nbghKxmh",
   "https://www.twitch.tv/kaicenat/clip/ResourcefulPleasantCasetteBIRB-o4dpCMlGWX1vzPry",
-  "https://www.twitch.tv/ishowspeed/clip/CrypticStrongRatBloodTrail-qU-oZxcrr0gVwjd-"
+  "https://www.twitch.tv/ishowspeed/clip/CrypticStrongRatBloodTrail-qU-oZxcrr0gVwjd-",
+  "https://www.twitch.tv/kaicenat/clip/ObedientClearHabaneroNomNom-8GPzfsHq2dvJ7Ntz",
+  "https://www.twitch.tv/kaicenat/clip/BraveConfidentWoodpeckerNotLikeThis-qnwT3ZHX9SpgKTZb",
+  "https://www.twitch.tv/kaicenat/clip/DarkRenownedMeerkatWoofer-hNDW4Z08d6sKo6r6",
+  "https://www.twitch.tv/kaicenat/clip/EnchantingSilkyReindeerPraiseIt-sSWYuTGwYUIDkKy1"
  ],
  "batches": [
   {
@@ -105,6 +109,20 @@
     "lacy": "IRL Thanksgiving streams, no GTA",
     "jasontheween": "IRL streams; the few GTA clips were strip club / unclear",
     "stableronaldo": "IRL streams, no GTA"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "clips": 1,
+   "ids": [
+    "kaicenat-2"
+   ],
+   "skipped": {
+    "lacy": "IRL (card openings, Christmas) and another game, no GTA",
+    "jasontheween": "Valorant tournament + IRL, no GTA",
+    "stableronaldo": "Valorant tournament + IRL, no GTA",
+    "ishowspeed": "only 3 new clips: the ending (spoiler), a dark night-vision mission, a story cutscene",
+    "kaicenat_note": "kaicenat-1/-15 are re-clips of the Nov 26 race crash; kaicenat-11 (bridge jump) is muted by Twitch for the first 17 s"
    }
   }
  ]

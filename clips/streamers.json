@@ -29,7 +29,8 @@
       "Small facecam box at the top-left during gameplay; full-screen camera while talking (use fit). Burned-in captions: crop at 0.88. Some clips are MUTED by Twitch (music); check volume before using.",
       "Nov 20: in apartment scenes the facecam sits lower, 0.0,0.405,0.2,0.15; check each clip.",
       "Nov 22: facecam now at 0.0,0.405,0.2,0.19 (saved as default).",
-      "Nov 26: Kai vs Speed race-to-$1M collab; his cam is a tiny box at the left (0,0.28,0.11,0.24) with Speed's cam at the right, so use layout fit."
+      "Nov 26: Kai vs Speed race-to-$1M collab; his cam is a tiny box at the left (0,0.28,0.11,0.24) with Speed's cam at the right, so use layout fit.",
+      "Nov 30: in the Kai vs Speed race overlay his cam is at 0.0,0.31,0.125,0.217; stack works for reactions over loading screens."
     ],
     "game_box": "0,0,1,0.88",
     "active": true
@@ -178,7 +179,8 @@
     "schedule": "5 finished clips (1 per active streamer) every 2 days, ready by 9 am Arizona time; sent straight to the user, no storyboard",
     "set": "2026-11-19",
     "notes": [
-      "Launch week: every streamer's top clips are strip club/shower/sex scenes and the bridge ending (story spoiler). Look past them."
+      "Launch week: every streamer's top clips are strip club/shower/sex scenes and the bridge ending (story spoiler). Look past them.",
+      "Late Nov: Lacy, Jason and Ron mostly IRL/Valorant; Kai and Speed still on GTA. Batches have been 1-2 clips; asked the user (Nov 26, Nov 28) whether to add streamers."
     ]
   }
 }

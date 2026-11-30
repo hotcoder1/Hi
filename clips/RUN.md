@@ -13,6 +13,7 @@ Skill: `gta6-streamer-clips/` (read `SKILL.md`, `references/gta6-moments.md`, an
    - SKIP nudity and sexual content (showers, strip club, lap dances, "🔞" / "gyat" titles: in launch week these are the most-viewed clips and they get accounts banned), muted clips, slurs, story spoilers, other games, and clips that are just the streamer talking with no GTA on screen.
    - SKIP the ending (Lucia on the bridge, police, "worst ending", "finale"): it's the biggest story spoiler and every streamer clips it.
    - PREFER a clear funny or wild moment (see gta6-moments.md); views break ties.
+   - SKIP re-clips of a moment already sent (same transcript as a past batch's clip), and clips whose key moment is muted (check per-second loudness: -90 dB stretches = Twitch muted it).
    - If a streamer has nothing usable, skip them this run and say so; don't fill with a weak clip.
 4. **Layout**: facecam and crop come from `streamers.json`. If a streamer's overlay moved (empty facecam panel in a still), measure it from `grid_<login>.png` and pass a per-clip `facecam`. Check with `render_batch.py ... --mode still` and look at the stills.
 5. **Write `vods/run-$D/batch.json`**: per clip id, streamer, keep ranges (trim dead air; 10–35 s), title (3–8 words), post_caption (hook line + `🎥 @<login> on Twitch` + `#gta6 #gtavi #gta6clips #<login> #vicecity`). If `memes/library.json` and `sfx/library.json` exist, add 1–2 meme beats per clip (memes.md).

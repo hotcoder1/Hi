@@ -1,0 +1,27 @@
+{
+ "date": "2026-11-30",
+ "clips": [
+  {
+   "id": "kaicenat-2",
+   "streamer": "kaicenat",
+   "keep": [
+    "0-10",
+    "12.5-21"
+   ],
+   "layout": "stack",
+   "game": "0,0,1,0.88",
+   "url": "https://www.twitch.tv/kaicenat/clip/ObedientClearHabaneroNomNom-8GPzfsHq2dvJ7Ntz",
+   "title": "Kai got wasted and was still winning",
+   "post_caption": "5 stars, wasted… and somehow still ahead of Speed 😭\n🎥 @kaicenat on Twitch\n#gta6 #gtavi #gta6clips #kaicenat #vicecity",
+   "facecam": "0.0,0.31,0.125,0.217",
+   "punch": 3.3
+  }
+ ],
+ "skipped": {
+  "lacy": "IRL (card openings, Christmas) and another game, no GTA",
+  "jasontheween": "Valorant tournament + IRL, no GTA",
+  "stableronaldo": "Valorant tournament + IRL, no GTA",
+  "ishowspeed": "only 3 new clips: the ending (spoiler), a dark night-vision mission, a story cutscene",
+  "kaicenat_note": "kaicenat-1/-15 are re-clips of the Nov 26 race crash; kaicenat-11 (bridge jump) is muted by Twitch for the first 17 s"
+ }
+}
