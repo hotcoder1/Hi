@@ -30,7 +30,8 @@
       "Nov 20: in apartment scenes the facecam sits lower, 0.0,0.405,0.2,0.15; check each clip.",
       "Nov 22: facecam now at 0.0,0.405,0.2,0.19 (saved as default).",
       "Nov 26: Kai vs Speed race-to-$1M collab; his cam is a tiny box at the left (0,0.28,0.11,0.24) with Speed's cam at the right, so use layout fit.",
-      "Nov 30: in the Kai vs Speed race overlay his cam is at 0.0,0.31,0.125,0.217; stack works for reactions over loading screens."
+      "Nov 30: in the Kai vs Speed race overlay his cam is at 0.0,0.31,0.125,0.217; stack works for reactions over loading screens.",
+      "Dec 2: IRL streams only (Iron Man suit, Christmas)."
     ],
     "game_box": "0,0,1,0.88",
     "active": true
@@ -60,7 +61,8 @@
       "Stream title has a !CLIPPING command (likely a clipping program).",
       "Facecam top-left. The release countdown clip needs the fit layout so the timer shows.",
       "Nov 24: his burned-in captions start at y 0.89; crop at 0.87.",
-      "Nov 26: no GTA clips since Nov 24 (IRL / other games)."
+      "Nov 26: no GTA clips since Nov 24 (IRL / other games).",
+      "Dec 2: back to Fortnite competitive (with Clix); no GTA since ~Nov 24."
     ],
     "active": true,
     "game_box": "0,0,1,0.87"

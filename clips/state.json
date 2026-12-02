@@ -1,5 +1,5 @@
 {
- "last_run": "2026-11-30T13:00Z",
+ "last_run": "2026-12-02T13:00Z",
  "used_urls": [
   "https://www.twitch.tv/xqc/clip/WealthyNimbleHamsterDansGame-yrU7UShZomelh1Ke",
   "https://www.twitch.tv/xqc/clip/TrustworthyCarefulJalapenoKAPOW--CPhZdDJiBW-X0-C",
@@ -42,7 +42,10 @@
   "https://www.twitch.tv/kaicenat/clip/ObedientClearHabaneroNomNom-8GPzfsHq2dvJ7Ntz",
   "https://www.twitch.tv/kaicenat/clip/BraveConfidentWoodpeckerNotLikeThis-qnwT3ZHX9SpgKTZb",
   "https://www.twitch.tv/kaicenat/clip/DarkRenownedMeerkatWoofer-hNDW4Z08d6sKo6r6",
-  "https://www.twitch.tv/kaicenat/clip/EnchantingSilkyReindeerPraiseIt-sSWYuTGwYUIDkKy1"
+  "https://www.twitch.tv/kaicenat/clip/EnchantingSilkyReindeerPraiseIt-sSWYuTGwYUIDkKy1",
+  "https://www.twitch.tv/ishowspeed/clip/HumbleBigSharkWow-wwmaOReYKkRORpmG",
+  "https://www.twitch.tv/jasontheween/clip/ExpensiveExuberantDurianUWot-f5iZJzglZkN9w42d",
+  "https://www.twitch.tv/ishowspeed/clip/SaltyNurturingLemurTheTarFu-3ej0bUCgdkgqGxkT"
  ],
  "batches": [
   {
@@ -123,6 +126,19 @@
     "stableronaldo": "Valorant tournament + IRL, no GTA",
     "ishowspeed": "only 3 new clips: the ending (spoiler), a dark night-vision mission, a story cutscene",
     "kaicenat_note": "kaicenat-1/-15 are re-clips of the Nov 26 race crash; kaicenat-11 (bridge jump) is muted by Twitch for the first 17 s"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "clips": 1,
+   "ids": [
+    "ishowspeed-11"
+   ],
+   "skipped": {
+    "lacy": "playing Fortnite now, no GTA",
+    "jasontheween": "IRL/Valorant; only GTA clips were a re-clip of the Nov 20 save-loss and the ending",
+    "stableronaldo": "IRL/Valorant/AI chat, no GTA",
+    "kaicenat": "IRL all two days (Iron Man suit, Christmas stream), no GTA"
    }
   }
  ]

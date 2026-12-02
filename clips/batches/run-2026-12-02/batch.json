@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-02",
+ "clips": [
+  {
+   "id": "ishowspeed-11",
+   "streamer": "ishowspeed",
+   "keep": [
+    "8-38"
+   ],
+   "url": "https://www.twitch.tv/ishowspeed/clip/HumbleBigSharkWow-wwmaOReYKkRORpmG",
+   "title": "Speed failed the GTA 6 heist",
+   "post_caption": "so close to the getaway bus… FAILED 😭\n🎥 @ishowspeed on Twitch\n#gta6 #gtavi #gta6clips #ishowspeed #vicecity",
+   "punch": 25.3
+  }
+ ],
+ "skipped": {
+  "lacy": "playing Fortnite now, no GTA",
+  "jasontheween": "IRL/Valorant; only GTA clips were a re-clip of the Nov 20 save-loss and the ending",
+  "stableronaldo": "IRL/Valorant/AI chat, no GTA",
+  "kaicenat": "IRL all two days (Iron Man suit, Christmas stream), no GTA"
+ }
+}

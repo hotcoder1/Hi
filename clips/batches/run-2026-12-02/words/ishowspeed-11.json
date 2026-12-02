@@ -1,0 +1,397 @@
+{
+ "language": "en",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.48,
+   "text": "What's going on?"
+  },
+  {
+   "start": 0.48,
+   "end": 3.18,
+   "text": "Are we going out there?"
+  },
+  {
+   "start": 3.5,
+   "end": 5.5,
+   "text": "Can't stay here. Let's go."
+  },
+  {
+   "start": 9.08,
+   "end": 10.76,
+   "text": "Fast! Rapido!"
+  },
+  {
+   "start": 11.18,
+   "end": 13.1,
+   "text": "This smoke has been working for too long!"
+  },
+  {
+   "start": 13.52,
+   "end": 14.06,
+   "text": "Come on, Rookie!"
+  },
+  {
+   "start": 14.64,
+   "end": 16.06,
+   "text": "Oh shit! Where are you?"
+  },
+  {
+   "start": 17.34,
+   "end": 18.38,
+   "text": "Suspect approaching!"
+  },
+  {
+   "start": 18.8,
+   "end": 19.34,
+   "text": "Get to the bus!"
+  },
+  {
+   "start": 20.76,
+   "end": 21.84,
+   "text": "Get to the bus!"
+  },
+  {
+   "start": 26.1,
+   "end": 26.98,
+   "text": "What the?"
+  },
+  {
+   "start": 27.76,
+   "end": 28.44,
+   "text": "What?"
+  },
+  {
+   "start": 29.04,
+   "end": 40.4,
+   "text": "I keep getting sold up! This fucking roll guy!"
+  },
+  {
+   "start": 41.54,
+   "end": 42.32,
+   "text": "This war!"
+  },
+  {
+   "start": 43.06,
+   "end": 55.14,
+   "text": "I got to the bus I got there"
+  }
+ ],
+ "words": [
+  {
+   "start": 0.0,
+   "end": 0.48,
+   "word": "What's"
+  },
+  {
+   "start": 0.48,
+   "end": 0.48,
+   "word": "going"
+  },
+  {
+   "start": 0.48,
+   "end": 0.48,
+   "word": "on?"
+  },
+  {
+   "start": 0.48,
+   "end": 0.48,
+   "word": "Are"
+  },
+  {
+   "start": 0.48,
+   "end": 1.54,
+   "word": "we"
+  },
+  {
+   "start": 1.54,
+   "end": 2.76,
+   "word": "going"
+  },
+  {
+   "start": 2.76,
+   "end": 3.0,
+   "word": "out"
+  },
+  {
+   "start": 3.0,
+   "end": 3.18,
+   "word": "there?"
+  },
+  {
+   "start": 3.5,
+   "end": 3.84,
+   "word": "Can't"
+  },
+  {
+   "start": 3.84,
+   "end": 3.98,
+   "word": "stay"
+  },
+  {
+   "start": 3.98,
+   "end": 4.44,
+   "word": "here."
+  },
+  {
+   "start": 4.8,
+   "end": 5.24,
+   "word": "Let's"
+  },
+  {
+   "start": 5.24,
+   "end": 5.5,
+   "word": "go."
+  },
+  {
+   "start": 9.08,
+   "end": 9.76,
+   "word": "Fast!"
+  },
+  {
+   "start": 10.08,
+   "end": 10.76,
+   "word": "Rapido!"
+  },
+  {
+   "start": 11.18,
+   "end": 11.5,
+   "word": "This"
+  },
+  {
+   "start": 11.5,
+   "end": 11.72,
+   "word": "smoke"
+  },
+  {
+   "start": 11.72,
+   "end": 11.9,
+   "word": "has"
+  },
+  {
+   "start": 11.9,
+   "end": 11.98,
+   "word": "been"
+  },
+  {
+   "start": 11.98,
+   "end": 12.22,
+   "word": "working"
+  },
+  {
+   "start": 12.22,
+   "end": 12.58,
+   "word": "for"
+  },
+  {
+   "start": 12.58,
+   "end": 12.7,
+   "word": "too"
+  },
+  {
+   "start": 12.7,
+   "end": 13.1,
+   "word": "long!"
+  },
+  {
+   "start": 13.52,
+   "end": 13.64,
+   "word": "Come"
+  },
+  {
+   "start": 13.64,
+   "end": 13.82,
+   "word": "on,"
+  },
+  {
+   "start": 13.92,
+   "end": 14.06,
+   "word": "Rookie!"
+  },
+  {
+   "start": 14.64,
+   "end": 14.84,
+   "word": "Oh"
+  },
+  {
+   "start": 14.84,
+   "end": 14.96,
+   "word": "shit!"
+  },
+  {
+   "start": 15.22,
+   "end": 15.66,
+   "word": "Where"
+  },
+  {
+   "start": 15.66,
+   "end": 15.76,
+   "word": "are"
+  },
+  {
+   "start": 15.76,
+   "end": 16.06,
+   "word": "you?"
+  },
+  {
+   "start": 17.34,
+   "end": 18.02,
+   "word": "Suspect"
+  },
+  {
+   "start": 18.02,
+   "end": 18.38,
+   "word": "approaching!"
+  },
+  {
+   "start": 18.8,
+   "end": 18.94,
+   "word": "Get"
+  },
+  {
+   "start": 18.94,
+   "end": 19.04,
+   "word": "to"
+  },
+  {
+   "start": 19.04,
+   "end": 19.14,
+   "word": "the"
+  },
+  {
+   "start": 19.14,
+   "end": 19.34,
+   "word": "bus!"
+  },
+  {
+   "start": 20.76,
+   "end": 21.36,
+   "word": "Get"
+  },
+  {
+   "start": 21.36,
+   "end": 21.48,
+   "word": "to"
+  },
+  {
+   "start": 21.48,
+   "end": 21.58,
+   "word": "the"
+  },
+  {
+   "start": 21.58,
+   "end": 21.84,
+   "word": "bus!"
+  },
+  {
+   "start": 26.1,
+   "end": 26.78,
+   "word": "What"
+  },
+  {
+   "start": 26.78,
+   "end": 26.98,
+   "word": "the?"
+  },
+  {
+   "start": 27.76,
+   "end": 28.44,
+   "word": "What?"
+  },
+  {
+   "start": 29.04,
+   "end": 29.38,
+   "word": "I"
+  },
+  {
+   "start": 36.96,
+   "end": 37.16,
+   "word": "keep"
+  },
+  {
+   "start": 37.16,
+   "end": 37.38,
+   "word": "getting"
+  },
+  {
+   "start": 37.38,
+   "end": 38.04,
+   "word": "sold"
+  },
+  {
+   "start": 38.04,
+   "end": 38.56,
+   "word": "up!"
+  },
+  {
+   "start": 39.12,
+   "end": 39.34,
+   "word": "This"
+  },
+  {
+   "start": 39.34,
+   "end": 39.56,
+   "word": "fucking"
+  },
+  {
+   "start": 39.56,
+   "end": 39.98,
+   "word": "roll"
+  },
+  {
+   "start": 39.98,
+   "end": 40.4,
+   "word": "guy!"
+  },
+  {
+   "start": 41.54,
+   "end": 41.84,
+   "word": "This"
+  },
+  {
+   "start": 41.84,
+   "end": 42.32,
+   "word": "war!"
+  },
+  {
+   "start": 43.06,
+   "end": 43.68,
+   "word": "I"
+  },
+  {
+   "start": 43.68,
+   "end": 43.94,
+   "word": "got"
+  },
+  {
+   "start": 43.94,
+   "end": 44.14,
+   "word": "to"
+  },
+  {
+   "start": 44.14,
+   "end": 44.34,
+   "word": "the"
+  },
+  {
+   "start": 44.34,
+   "end": 44.64,
+   "word": "bus"
+  },
+  {
+   "start": 44.64,
+   "end": 47.48,
+   "word": "I"
+  },
+  {
+   "start": 49.66,
+   "end": 54.82,
+   "word": "got"
+  },
+  {
+   "start": 54.82,
+   "end": 55.14,
+   "word": "there"
+  }
+ ]
+}
