@@ -1,0 +1,322 @@
+{
+ "language": "en",
+ "segments": [
+  {
+   "start": 4.94,
+   "end": 6.86,
+   "text": "Do I put money in my family savings?"
+  },
+  {
+   "start": 21.97,
+   "end": 22.45,
+   "text": "Yes"
+  },
+  {
+   "start": 25.37,
+   "end": 26.61,
+   "text": "Go back that's you"
+  },
+  {
+   "start": 28.31,
+   "end": 29.69,
+   "text": "Go back that's you"
+  },
+  {
+   "start": 31.99,
+   "end": 32.71,
+   "text": "That's me"
+  },
+  {
+   "start": 35.35,
+   "end": 43.6,
+   "text": "So y'all saying this person look like me"
+  },
+  {
+   "start": 45.12,
+   "end": 53.8,
+   "text": "Y'all saying this person look like me, like stop playing with me bro, it's too early"
+  },
+  {
+   "start": 53.8,
+   "end": 55.6,
+   "text": "in the morning for y'all to be playing bro."
+  }
+ ],
+ "words": [
+  {
+   "start": 4.94,
+   "end": 5.52,
+   "word": "Do"
+  },
+  {
+   "start": 5.52,
+   "end": 5.66,
+   "word": "I"
+  },
+  {
+   "start": 5.66,
+   "end": 5.82,
+   "word": "put"
+  },
+  {
+   "start": 5.82,
+   "end": 6.06,
+   "word": "money"
+  },
+  {
+   "start": 6.06,
+   "end": 6.16,
+   "word": "in"
+  },
+  {
+   "start": 6.16,
+   "end": 6.24,
+   "word": "my"
+  },
+  {
+   "start": 6.24,
+   "end": 6.48,
+   "word": "family"
+  },
+  {
+   "start": 6.48,
+   "end": 6.86,
+   "word": "savings?"
+  },
+  {
+   "start": 21.97,
+   "end": 22.45,
+   "word": "Yes"
+  },
+  {
+   "start": 25.37,
+   "end": 25.85,
+   "word": "Go"
+  },
+  {
+   "start": 25.85,
+   "end": 26.09,
+   "word": "back"
+  },
+  {
+   "start": 26.09,
+   "end": 26.41,
+   "word": "that's"
+  },
+  {
+   "start": 26.41,
+   "end": 26.61,
+   "word": "you"
+  },
+  {
+   "start": 28.31,
+   "end": 28.79,
+   "word": "Go"
+  },
+  {
+   "start": 28.79,
+   "end": 29.11,
+   "word": "back"
+  },
+  {
+   "start": 29.11,
+   "end": 29.47,
+   "word": "that's"
+  },
+  {
+   "start": 29.47,
+   "end": 29.69,
+   "word": "you"
+  },
+  {
+   "start": 31.99,
+   "end": 32.47,
+   "word": "That's"
+  },
+  {
+   "start": 32.47,
+   "end": 32.71,
+   "word": "me"
+  },
+  {
+   "start": 35.35,
+   "end": 35.83,
+   "word": "So"
+  },
+  {
+   "start": 41.82,
+   "end": 42.3,
+   "word": "y"
+  },
+  {
+   "start": 42.3,
+   "end": 42.34,
+   "word": "'all"
+  },
+  {
+   "start": 42.34,
+   "end": 42.52,
+   "word": "saying"
+  },
+  {
+   "start": 42.52,
+   "end": 42.64,
+   "word": "this"
+  },
+  {
+   "start": 42.64,
+   "end": 42.82,
+   "word": "person"
+  },
+  {
+   "start": 42.82,
+   "end": 43.0,
+   "word": "look"
+  },
+  {
+   "start": 43.0,
+   "end": 43.2,
+   "word": "like"
+  },
+  {
+   "start": 43.2,
+   "end": 43.6,
+   "word": "me"
+  },
+  {
+   "start": 45.12,
+   "end": 45.56,
+   "word": "Y"
+  },
+  {
+   "start": 45.56,
+   "end": 45.64,
+   "word": "'all"
+  },
+  {
+   "start": 45.64,
+   "end": 45.86,
+   "word": "saying"
+  },
+  {
+   "start": 45.86,
+   "end": 46.02,
+   "word": "this"
+  },
+  {
+   "start": 46.02,
+   "end": 46.26,
+   "word": "person"
+  },
+  {
+   "start": 46.26,
+   "end": 46.46,
+   "word": "look"
+  },
+  {
+   "start": 46.46,
+   "end": 46.68,
+   "word": "like"
+  },
+  {
+   "start": 46.68,
+   "end": 46.94,
+   "word": "me,"
+  },
+  {
+   "start": 50.6,
+   "end": 51.14,
+   "word": "like"
+  },
+  {
+   "start": 51.14,
+   "end": 51.42,
+   "word": "stop"
+  },
+  {
+   "start": 51.42,
+   "end": 51.84,
+   "word": "playing"
+  },
+  {
+   "start": 51.84,
+   "end": 52.04,
+   "word": "with"
+  },
+  {
+   "start": 52.04,
+   "end": 52.16,
+   "word": "me"
+  },
+  {
+   "start": 52.16,
+   "end": 52.38,
+   "word": "bro,"
+  },
+  {
+   "start": 52.96,
+   "end": 53.24,
+   "word": "it's"
+  },
+  {
+   "start": 53.24,
+   "end": 53.4,
+   "word": "too"
+  },
+  {
+   "start": 53.4,
+   "end": 53.8,
+   "word": "early"
+  },
+  {
+   "start": 53.8,
+   "end": 54.0,
+   "word": "in"
+  },
+  {
+   "start": 54.0,
+   "end": 54.08,
+   "word": "the"
+  },
+  {
+   "start": 54.08,
+   "end": 54.3,
+   "word": "morning"
+  },
+  {
+   "start": 54.3,
+   "end": 54.48,
+   "word": "for"
+  },
+  {
+   "start": 54.48,
+   "end": 54.6,
+   "word": "y"
+  },
+  {
+   "start": 54.6,
+   "end": 54.66,
+   "word": "'all"
+  },
+  {
+   "start": 54.66,
+   "end": 54.74,
+   "word": "to"
+  },
+  {
+   "start": 54.74,
+   "end": 54.86,
+   "word": "be"
+  },
+  {
+   "start": 54.86,
+   "end": 55.24,
+   "word": "playing"
+  },
+  {
+   "start": 55.24,
+   "end": 55.6,
+   "word": "bro."
+  }
+ ]
+}
